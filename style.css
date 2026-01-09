@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: #d6c4ff; /* roxo claro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    background: white;
+    padding: 30px;
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    background: #7b4dff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Efeito de brilho */
+.login-container button:hover {
+    box-shadow: 0 0 15px #7b4dff;
+}
+
+.login-container button:active {
+    box-shadow: 0 0 25px #9f7cff;
+    transform: scale(0.97);
+}
+#mensagem {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* Brilho animado */
+@keyframes brilho {
+    0% { box-shadow: 0 0 5px #7b4dff; }
+    50% { box-shadow: 0 0 25px #9f7cff; }
+    100% { box-shadow: 0 0 5px #7b4dff; }
+}
+
+.login-container button:active {
+    animation: brilho 0.4s;
+}
+.link-cadastro {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #4518c0;
+    text-decoration: none;
+}
+
+.link-cadastro:hover {
+    text-decoration: underline;
+}
+.btn-secundario {
+    display: block;
+    margin-top: 10px;
+    padding: 10px;
+    text-align: center;
+    background: transparent;
+    border: 2px solid #7b4dff;
+    color: #7b4dff;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-secundario:hover {
+    background: #7b4dff;
+    color: white;
+}
+.dashboard-container {
+    background: white;
+    padding: 40px;
+    width: 350px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+.dashboard-container h2 {
+    margin-bottom: 15px;
+}
+
+#usuarioLogado {
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: #444;
+}
+
+.btn-logout {
+    width: 100%;
+    padding: 12px;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-logout:hover {
+    box-shadow: 0 0 15px #ff4d4d;
+}
